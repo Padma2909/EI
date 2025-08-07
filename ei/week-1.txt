@@ -1,0 +1,48 @@
+| *Command*              | *Explanation*                     |
+| ------------------------ | ----------------------------------- |
+| git init               | Initializes a new Git repository    |
+| git clone <url>        | Copies a remote repo to local       |
+| git status             | Shows changed files                 |
+| git add <file>         | Stages file for commit              |
+| git add .              | Stages all files                    |
+| git commit -m "msg"    | Saves staged changes with message   |
+| git log                | Shows commit history                |
+| git diff               | Shows changes not yet staged        |
+| git branch             | Lists branches                      |
+| git checkout <branch>  | Switches to another branch          |
+| git checkout -b <name> | Creates and switches to new branch  |
+| git merge <branch>     | Merges branch into current branch   |
+| git remote -v          | Shows remote URL                    |
+| git push               | Sends changes to remote repo        |
+| git pull               | Gets latest changes from remote     |
+| git config             | Sets Git configuration              |
+| git rm <file>          | Deletes file from working & staging |
+| git reset <file>       | Unstages file                       |
+| git stash              | Temporarily saves changes           |
+
+
+
+| *Command*                     | *Explanation*                                      |
+|------------------------------|----------------------------------------------------|
+| git mv <old> <new>           | Renames or moves a file                            |
+| git log --graph              | Shows commit history as a graph                    |
+| git log -p                   | Shows patch (diff) with each commit                |
+| git diff --staged            | Shows differences between staged and last commit   |
+| git commit --amend           | Rewrites the last commit message or contents       |
+| git reset --hard             | Resets working directory and index to last commit  |
+| git reset --soft HEAD~1      | Undo last commit but keep changes staged           |
+| git clean -f                 | Removes untracked files                           |
+| git stash list               | Lists all stashed changes                          |
+| git stash drop               | Deletes a specific stash entry                     |
+| git fetch                    | Downloads changes but doesn't merge                |
+| git cherry-pick <commit>     | Applies a specific commit from another branch      |
+| git revert <commit>          | Reverts a commit (creates a new inverse commit)    |
+| git show                     | Shows content and metadata of a commit             |
+| git shortlog                 | Summarizes commits by author                       |
+| git blame <file>             | Shows who last modified each line in a file        |
+| git archive                  | Creates a tar or zip archive of the repo           |
+| git bisect                   | Finds the commit that introduced a bug             |
+| git reflog                   | Shows history of HEAD and branch movements         |
+| git config --global user.name "Name"       | Sets global username              |
+| git config --global user.email "email@x.com" | Sets global email               |
+
